@@ -1,0 +1,3 @@
+:HL["/panificadora-reis-taubate/_next/static/css/350129d3f3a87e3a.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"RhljdgLpBMvv6T4sI_Jdy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
