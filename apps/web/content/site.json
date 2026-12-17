@@ -1,0 +1,27 @@
+{
+  "brand": "Panificadora Reis",
+  "sub": "Padaria",
+  "title": "Pão na mesa.",
+  "desc": "Da primeira fatia do dia ao café da tarde, passe na Reis, na Avenida Independência.",
+  "cta": "Consultar a fornada",
+  "section": "O que vai à mesa?",
+  "items": [
+    [
+      "Pães",
+      "Antes de passar por aqui, pergunte quais pães acabaram de sair."
+    ],
+    [
+      "Café da tarde",
+      "Quer levar algo para acompanhar o café? Peça as sugestões do balcão."
+    ],
+    [
+      "Para compartilhar",
+      "Diga quantas pessoas vão comer e consulte opções para a sua mesa."
+    ]
+  ],
+  "address": "Av. Independência, 1680 - Vila Jaboticabeira, Taubaté - SP, 12031-001",
+  "number": "5512992399887",
+  "name": "Panificadora Reis",
+  "slug": "panificadora-reis-taubate",
+  "mode": "B"
+}

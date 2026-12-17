@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Cabeçalho editorial com filete, pão em destaque e entrada por aproximação. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

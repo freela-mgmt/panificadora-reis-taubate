@@ -1,0 +1,1 @@
+Display / Body · Playfair Display SC, Karla · tokens em config-tailwind. Botões e cabeçalho em apps/web/src/app.

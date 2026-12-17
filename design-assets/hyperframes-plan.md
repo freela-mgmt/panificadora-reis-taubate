@@ -1,0 +1,3 @@
+https://www.lepainquotidien.com/be/en
+{'stage': 'Cabeçalho editorial com filete, pão em destaque e entrada por aproximação.', 'source': 'Abertura animada e transições na apresentação dos pães', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [209196, 209206, 1775043], 'progress': 'entrada 1.1s, seleção manual por botão', 'catalog': 'B', 'applied': 'B'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/panificadora-reis-taubate/motion. 
